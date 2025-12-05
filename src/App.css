@@ -1,0 +1,105 @@
+
+.navbar {
+  max-width: 900px;              
+  width: 100%;
+  margin: 20px auto 30px auto;   
+  padding: 15px 25px;
+
+  background-color: #2a2a2a;   
+  border-radius: 15px;          
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+
+.theme-btn {
+  background-color: transparent;
+  border: 2px solid #fff;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.theme-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+
+body[data-theme="light"] .navbar {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+}
+
+body[data-theme="light"] .theme-btn {
+  border-color: #000;
+  color: #222;
+}
+
+body[data-theme="light"] .theme-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+.app-wrapper {
+  max-width: 900px;          
+  margin: 0 auto;            
+  padding: 20px;
+}
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  min-height: 100vh;
+}
+/* ----------------------------- */
+/*   CENTRER TOUTE L’APPLICATION */
+/* ----------------------------- */
+
+.page-wrapper {
+  max-width: 900px;        /* largeur max */
+  margin: 0 auto;          /* centre horizontalement */
+  padding: 30px;
+}
+
+/* Centrer le titre */
+.page-wrapper h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Centrer les boutons */
+button {
+  display: inline-block;
+}
+
+/* Centrer le conteneur des boutons du compteur */
+.counter-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 15px;
+}
